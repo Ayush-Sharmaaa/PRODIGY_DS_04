@@ -187,6 +187,5 @@ Some enhancements that can be added in the future:
 **Ayush Sharma**
 
 M.Tech in Artificial Intelligence and Machine Learning  
-Indian Institute of Technology Madras
 
 GitHub: https://github.com/Ayush-Sharmaaa
